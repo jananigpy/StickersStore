@@ -1,0 +1,14 @@
+# React UI
+eazystore-ui/node_modules/
+eazystore-ui/dist/
+eazystore-ui/.env
+eazystore-ui/.env.local
+eazystore-ui/.git-backup/
+
+# Spring Boot
+eazystore/target/
+eazystore/.idea/
+eazystore/*.iml
+
+# Environment files
+**/.env
