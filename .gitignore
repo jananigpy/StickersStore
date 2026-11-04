@@ -4,6 +4,7 @@ eazystore-ui/dist/
 eazystore-ui/.env
 eazystore-ui/.env.local
 eazystore-ui/.git-backup/
+eazystore/.git-backup/
 
 # Spring Boot
 eazystore/target/
