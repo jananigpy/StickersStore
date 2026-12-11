@@ -56,7 +56,7 @@ public class JWTTokenValidatorFilter extends OncePerRequestFilter {
                 }
 
             } catch (Exception exception) {
-                throw new BadCredentialsException("Invalid Token received!");
+                throw new BadCredentialsException("Invalid Token received!",exception);
             }
         }
         filterChain.doFilter(request, response);
