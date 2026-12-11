@@ -39,6 +39,7 @@ export default function ProductListings({ products }) {
       }
     });
   }, [products, searchText, selectedSort]);
+  console.log(filteredProducts);
 
   return (
     <div className="max-w-[1152px] mx-auto">

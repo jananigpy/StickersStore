@@ -149,7 +149,8 @@ export default function Contact() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="px-6 py-2 text-white dark:text-black text-xl rounded-md transition duration-200 bg-primary dark:bg-light hover:bg-dark dark:hover:bg-lighter"
+            className="px-6 py-2 text-white dark:text-black text-xl rounded-md transition duration-200
+             bg-primary dark:bg-light hover:bg-dark dark:hover:bg-lighter"
           >
             {isSubmitting ? "Submitting..." : "Submit"}
           </button>
